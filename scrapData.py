@@ -7,6 +7,8 @@ import pickle
 from selenium.webdriver.common.action_chains import ActionChains
 
 from teamData import *
+from cache_utils import load_last_matches, save_last_matches, cache_is_fresh, legacy_strings_from_cache
+from parsing_utils import parse_last_matches_from_lines
 from selenium.webdriver.common.by import By
 
 from selenium import webdriver
@@ -302,6 +304,7 @@ def get_head_to_head_result_of_two_teams(S,posTeam,team,team2):
         nb_win = int(element[0].text.split(" ")[0])
         nb_draw = int(element[1].text.split(" ")[0])
         nb_loose = int(element[2].text.split(" ")[0])
+        print(element)
     
         
         total = nb_win + nb_draw + nb_loose
@@ -351,7 +354,7 @@ def get_head_to_head_result_of_two_teams(S,posTeam,team,team2):
         return 0
 
 
-def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False):
+def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False,*,use_cache: bool = True, force_refresh: bool = False, max_cache_age_hours: int = 12):
     
     years = ["2024","2025","2026"]
     all_url = print_file_info("teamUrl.txt").split("\n")
@@ -364,10 +367,23 @@ def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False):
     national_team_list = print_file_info("nationalTeam.txt").lower().split("\n")
     national_team_list_url = print_file_info("nationalTeamUrl.txt").lower().split("\n")
     
+    # Cache fast-path
+    if use_cache and not force_refresh:
+        try:
+            payload = load_last_matches(team, National)
+            if payload and cache_is_fresh(payload, max_cache_age_hours, nbOfGameToAnalyze):
+                legacy = legacy_strings_from_cache(payload)
+                if len(legacy) >= nbOfGameToAnalyze:
+                    return legacy[:nbOfGameToAnalyze]
+        except Exception:
+            pass
+
     if National == False:
         S.driver.get(f"{all_url[posTeam]}calendrier/#tabPlayed")
+        source_url = f"{all_url[posTeam]}calendrier/#tabPlayed"
     else:
         S.driver.get(f"{national_team_list_url[national_team_list.index(team)]}/#tabPlayed")
+        source_url = f"{national_team_list_url[national_team_list.index(team)]}/#tabPlayed"
     lastResultXpath = "/html/body/div[3]/div[5]/div[1]/div[2]/div[2]/nav/a[2]"
     
     calendarXpath = "/html/body/div[3]/div[4]/div/div/nav/ul/li[4]/a"
@@ -377,69 +393,56 @@ def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False):
     element = WebDriverWait(S.driver,15).until(
     EC.presence_of_element_located((By.XPATH, tabResultXpath)))
 
-    listOfResult = []
     lastXmatch = element.text
     lastXmatchSplit = lastXmatch.split("\n")
-    index = 1
-    string = ""
-    first = True
-    team = team.lower()
-    change = False
-    
-    for i in range(len(lastXmatchSplit)):
-        if "2022" in lastXmatchSplit[i] or "2023" in lastXmatchSplit[i] or "2024" in lastXmatchSplit[i] or "2025" in lastXmatchSplit[i] or "2026" in lastXmatchSplit[i] or "terminé" in lastXmatchSplit[i].lower() or isSlash(lastXmatchSplit[i].lower()) == True:
-            continue
-        else:
-            if is_num(lastXmatchSplit[i].replace(" ","-")) == False and lastXmatchSplit[i].replace(" ","-") in string:
-                string+= remove_first_two_elem(lastXmatchSplit[i].replace(" ","-")) + " "
-                #print("dzdzd " ,  remove_first_two_elem(lastXmatchSplit[i].replace(" ","-")))
-            else:
-                string+= lastXmatchSplit[i].replace(" ","-") + " "
-            if index % 4 == 0 and index > 0:
-                checkStr = string.split(" ")
-                notNb = 0
-                lst = []
-                for str in checkStr:
-                    if len(lst) > 4:
-                        lst = []
-                        break
-                    if is_num(str) == False:
-                        notNb+=1
-                        lst.append(str.lower())
-                    else:
-                        notNb = 0
-                    if notNb == 2:
-                        index-=1
-                        change = True
-                    
-                    if notNb == 3:
-                        string = string.lower().replace(lst[0],"",1).replace(lst[1],"",1)
-                        index-=1
-                        change = True
-                    
-                lst = []
-                digit_count = sum(char.isdigit() for char in string.strip().lower())
-                if index == 4 or (change == True and index == 2) and len(string.split()) == 4 and "/" not in string.strip().lower():
-                    #print("on est al " , string.strip().lower())
-                    if checkNum(string.strip().lower()) == True:
-                        listOfResult.append(string.strip().lower())
-                    string = ""
-                    change = False
-                    index = 0
-            if len(listOfResult) >= nbOfGameToAnalyze:
-                break
-            #print("dendex " , index)
-            index+=1
-    if len(listOfResult) == 0:
+    team_l = team.lower()
+    structured, legacy_list = parse_last_matches_from_lines(lastXmatchSplit, team_l, nbOfGameToAnalyze)
+    if len(legacy_list) == 0:
         return []
-    if len(listOfResult) > 20:
-        listOfResult = listOfResult[0:20]
-    return listOfResult
+    if len(legacy_list) > 20:
+        legacy_list = legacy_list[0:20]
+
+    # Save into cache
+    try:
+        payload = {
+            "team": team_l,
+            "national": bool(National),
+            "source_url": source_url,
+            "scraped_at": datetime.now().isoformat(),
+            "matches": structured,
+        }
+        save_last_matches(team, National, payload)
+    except Exception:
+        pass
+
+    return legacy_list
 
 
 def has_Team_Played_since_september(S,team,posTeam):
     
     try:
+        # Try cache first
+        try:
+            payload = load_last_matches(team, False)
+            if payload and len(payload.get("matches", [])) > 0:
+                # Derive from period label if present, otherwise assume recent
+                period = payload["matches"][0].get("period") or ""
+                good_month = ["septembre","octobre","novembre","décembre"]
+                today_year = int(date.today().year)
+                for m in good_month:
+                    if m in str(period).lower():
+                        # get year from period if any, else consider it fresh
+                        year = None
+                        for y in ["2022","2023","2024","2025","2026"]:
+                            if y in str(period):
+                                year = int(y)
+                                break
+                        if year is None or year >= today_year:
+                            return True
+                        break
+        except Exception:
+            pass
+
         all_url = print_file_info("teamUrl.txt").split("\n")
         S.driver.get(f"{all_url[posTeam]}calendrier/#tabPlayed")
         tabResultXpath = "/html/body/div[4]/div[5]/div[1]/div[2]/div[2]/div/div[2]/div[1]/div[1]/div"

@@ -26,6 +26,27 @@ To start the bot just do
 
 ```bash
     python foot.py
+## Caching of last matches (new)
+
+- Location: `data_cache/last_matches/` with files named `<sanitized-team>__club.json` or `<sanitized-team>__national.json`.
+- Schema example:
+
+```
+{
+  "team": "arsenal",
+  "national": false,
+  "source_url": "https://.../calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T12:00:00Z",
+  "matches": [
+    { "period": "octobre 2025", "home": "Arsenal", "away": "Brighton", "score": {"home": 2, "away": 0} }
+  ]
+}
+```
+
+- Freshness: caches are considered fresh for 12 hours by default and must contain at least the requested number of matches.
+- Backward-compatibility: existing code continues to receive the legacy list format like `"arsenal 2 brighton 0"`.
+- Force refresh: pass `force_refresh=True` to `Get_Last_X_Games_Result` to ignore cache.
+
 ```
 
 ## What this bot do ?
