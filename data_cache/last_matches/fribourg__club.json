@@ -1,0 +1,148 @@
+{
+  "team": "fribourg",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/sc-fribourg/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:10.409787",
+  "matches": [
+    {
+      "period": "février 2025",
+      "home": "düsseldorf",
+      "away": "fribourg",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "düsseldorf 1 fribourg 3"
+    },
+    {
+      "period": "février 2025",
+      "home": "leverkusen",
+      "away": "fribourg",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leverkusen 2 fribourg 0"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "utrecht",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "fribourg 2 utrecht 0"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "francfort",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "fribourg 2 francfort 2"
+    },
+    {
+      "period": "février 2025",
+      "home": "m'gladbach",
+      "away": "fribourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "m'gladbach 0 fribourg 0"
+    },
+    {
+      "period": "février 2025",
+      "home": "bologne",
+      "away": "fribourg",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "bologne 1 fribourg 1"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "hoffenheim",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "fribourg 1 hoffenheim 1"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "bâle",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "fribourg 2 bâle 1"
+    },
+    {
+      "period": "février 2025",
+      "home": "brême",
+      "away": "fribourg",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "brême 0 fribourg 3"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "stuttgart",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "fribourg 3 stuttgart 1"
+    },
+    {
+      "period": "février 2025",
+      "home": "cologne",
+      "away": "fribourg",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "cologne 4 fribourg 1"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "augsbourg",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "fribourg 1 augsbourg 3"
+    },
+    {
+      "period": "février 2025",
+      "home": "sf lotte",
+      "away": "fribourg",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "sf-lotte 0 fribourg 2"
+    },
+    {
+      "period": "février 2025",
+      "home": "fribourg",
+      "away": "sandhausen",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "fribourg 2 sandhausen 1"
+    }
+  ]
+}

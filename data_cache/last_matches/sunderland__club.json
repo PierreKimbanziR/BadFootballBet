@@ -1,0 +1,108 @@
+{
+  "team": "sunderland",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/sunderland-afc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:37.256407",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "chelsea",
+      "away": "sunderland",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "chelsea 1 sunderland 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "wolverhampton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "sunderland 2 wolverhampton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "sunderland",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "man-united 2 sunderland 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "nottingham",
+      "away": "sunderland",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "nottingham 0 sunderland 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "sunderland 1 aston-villa 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "crystal palace",
+      "away": "sunderland",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "crystal-palace 0 sunderland 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "brentford",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "sunderland 2 brentford 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "huddersfield",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "sunderland 1 huddersfield 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "sunderland",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "burnley 2 sunderland 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "west ham",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "sunderland 3 west-ham 0"
+    }
+  ]
+}

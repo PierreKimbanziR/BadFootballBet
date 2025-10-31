@@ -1,0 +1,208 @@
+{
+  "team": "brême",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/sv-werder-breme/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:07.878123",
+  "matches": [
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "brême 1 union-berlin 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "heidenheim",
+      "away": "brême",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "heidenheim 2 brême 2"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "sankt pauli",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "brême 1 sankt-pauli 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "bayern munich",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "bayern-munich 4 brême 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "fribourg",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "brême 0 fribourg 3"
+    },
+    {
+      "period": "mai 2025",
+      "home": "m'gladbach",
+      "away": "brême",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "m'gladbach 0 brême 4"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "münster",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "brême 0 münster 2"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "leverkusen",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "brême 3 leverkusen 3"
+    },
+    {
+      "period": "mai 2025",
+      "home": "francfort",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "francfort 4 brême 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "bielefeld",
+      "away": "brême",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "bielefeld 1 brême 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "udinese",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "brême 1 udinese 2"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "udinese",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "brême 0 udinese 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "brême 0 hoffenheim 3"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "brême 0 hoffenheim 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "brême",
+      "away": "parme",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "brême 0 parme 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "kickers emden",
+      "away": "brême",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "kickers-emden 1 brême 3"
+    },
+    {
+      "period": "mai 2025",
+      "home": "verden 04",
+      "away": "brême",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "raw": "verden-04 0 brême 6"
+    },
+    {
+      "period": "mai 2025",
+      "home": "bremerhaven",
+      "away": "brême",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "bremerhaven 1 brême 4"
+    },
+    {
+      "period": "mai 2025",
+      "home": "blumenthal",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 6
+      },
+      "raw": "blumenthal 4 brême 6"
+    },
+    {
+      "period": "mai 2025",
+      "home": "meppen",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "meppen 4 brême 1"
+    }
+  ]
+}

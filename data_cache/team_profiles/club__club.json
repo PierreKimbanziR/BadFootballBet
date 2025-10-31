@@ -1,0 +1,27 @@
+{
+  "team": "club",
+  "national": false,
+  "scraped_at": "2025-10-30T21:41:38.690598",
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

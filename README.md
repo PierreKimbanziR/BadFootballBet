@@ -47,6 +47,82 @@ To start the bot just do
 - Backward-compatibility: existing code continues to receive the legacy list format like `"arsenal 2 brighton 0"`.
 - Force refresh: pass `force_refresh=True` to `Get_Last_X_Games_Result` to ignore cache.
 
+## Prediction data cache (profiles, H2H, odds)
+
+- Team profiles: `data_cache/team_profiles/<team>__club|national.json`
+  - league: `{ name?, country?, position, teams_count }`
+  - stats: `{ goals_for, goals_against, target_shots, dribbles, possession, passing_accuracy, center_accuracy, tackles, duels_won }`
+  - squad: `{ starting_xi: [...], unavailable: [...] }`
+  - Freshness default: 24h
+  - Builder: `python build_team_profiles_cache.py <country_index>`
+
+- Head-to-head: `data_cache/head_to_head/<teamA>__vs__<teamB>.json`
+  - impact: cached numeric adjustment used by `get_head_to_head_result_of_two_teams`
+  - Freshness default: 7 days
+  - Builder: `python build_head_to_head_cache.py <country_index> [--max-pairs N]`
+
+- Odds: `data_cache/odds/<teamA>__vs__<teamB>__YYYYMMDD.json`
+  - by_result: `{ W: "x.xx", D: "x.xx", L: "x.xx" }` for the given match date
+  - Freshness default: 3 hours
+
+All existing functions now read cache first and fall back to Selenium when stale/missing.
+
+## Ensuring up to 20 last matches
+- The scraper now attempts to load older results by clicking "show more" and scrolling the results tab.
+- If still short, it falls back to scrolling the full calendar page and appends more matches (deduplicated) until the requested count or no more content.
+- If a team truly has fewer than the requested number of matches in the available timeframe, fewer entries will be returned.
+
+## Offline Prediction Commands
+
+### Building a Dataset
+
+To build a dataset for offline predictions (cache all necessary data for a league):
+
+```bash
+python foot.py dataset:build --country-index 1 --games 20
+```
+
+Options:
+- `--country-index`: Index of the country/league (1-43)
+- `--games`: Number of matches to cache per team (default: 20)
+- `--include-h2h`: Also build head-to-head cache
+
+### Predicting a Match (Offline)
+
+To run a prediction using only cached data:
+
+```bash
+python foot.py predict:match --home "man-united" --away "brighton" --date 20251030
+```
+
+Options:
+- `--home`: Home team name
+- `--away`: Away team name
+- `--date`: Match date in YYYYMMDD format (optional, for odds lookup)
+
+### Backtesting Predictions
+
+To backtest a prediction by excluding the most recent match (to see how well the model would have predicted it):
+
+```bash
+python foot.py backtest:match --home "man-united" --away "brighton" --count 19
+```
+
+Options:
+- `--home`: Home team name
+- `--away`: Away team name
+- `--count`: Number of matches to use for prediction (default: 19, excluding the most recent)
+
+The backtest command will:
+1. Predict the match using all matches EXCEPT the most recent one
+2. Compare the prediction with the actual result from the cache
+3. Show whether the prediction was correct
+
+You can also access backtesting from the interactive menu:
+- Choose option 2 (League team)
+- Choose option 5 (Backtest prediction)
+- Select teams and number of matches to use
+
 ```
 
 ## What this bot do ?

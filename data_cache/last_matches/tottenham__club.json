@@ -1,0 +1,58 @@
+{
+  "team": "tottenham",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/tottenham-hotspur/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:34.313898",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "newcastle",
+      "away": "tottenham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "newcastle 2 tottenham 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "everton",
+      "away": "tottenham",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "everton 0 tottenham 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "monaco",
+      "away": "tottenham",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "monaco 0 tottenham 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "tottenham",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "tottenham 1 aston-villa 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "leeds",
+      "away": "tottenham",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "leeds 1 tottenham 2"
+    }
+  ]
+}

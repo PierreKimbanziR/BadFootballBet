@@ -1,0 +1,108 @@
+{
+  "team": "fulham",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/fulham-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:15.188180",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "wycombe",
+      "away": "fulham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "wycombe 1 fulham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "newcastle",
+      "away": "fulham",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "newcastle 2 fulham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "arsenal",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "fulham 0 arsenal 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "fulham",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "bournemouth 3 fulham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "aston villa",
+      "away": "fulham",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "aston-villa 3 fulham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "cambridge utd",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "fulham 1 cambridge-utd 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "brentford",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "fulham 3 brentford 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "leeds",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "fulham 1 leeds 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "chelsea",
+      "away": "fulham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "chelsea 2 fulham 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "bristol city",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "fulham 2 bristol-city 0"
+    }
+  ]
+}

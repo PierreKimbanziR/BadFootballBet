@@ -1,0 +1,108 @@
+{
+  "team": "aston-villa",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/aston-villa/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:48.956820",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "aston villa",
+      "away": "man city",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "aston-villa 1 man-city 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "go ahead",
+      "away": "aston villa",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "go-ahead 2 aston-villa 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "tottenham",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "tottenham 1 aston-villa 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "aston villa",
+      "away": "burnley",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "aston-villa 2 burnley 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "feyenoord",
+      "away": "aston villa",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "feyenoord 0 aston-villa 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "aston villa",
+      "away": "fulham",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "aston-villa 3 fulham 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "aston villa",
+      "away": "bologne",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "aston-villa 1 bologne 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "sunderland",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "sunderland 1 aston-villa 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "brentford",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "brentford 1 aston-villa 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "everton",
+      "away": "aston villa",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "everton 0 aston-villa 0"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "team": "hoffenheim",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/tsg-1899-hoffenheim/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:05.300873",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "sankt pauli",
+      "away": "hoffenheim",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "sankt-pauli 2 hoffenheim 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "heidenheim",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "hoffenheim 3 heidenheim 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "sankt pauli",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "sankt-pauli 0 hoffenheim 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "cologne",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "hoffenheim 0 cologne 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "fribourg",
+      "away": "hoffenheim",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "fribourg 1 hoffenheim 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "hoffenheim 1 bayern-munich 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "hoffenheim",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "union-berlin 2 hoffenheim 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "francfort",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "hoffenheim 1 francfort 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "leverkusen",
+      "away": "hoffenheim",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "leverkusen 1 hoffenheim 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "rostock",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "rostock 0 hoffenheim 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "brême",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "brême 0 hoffenheim 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "brême",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "brême 0 hoffenheim 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "darmstadt",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "hoffenheim 5 darmstadt 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "homburg",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "hoffenheim 4 homburg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "elversberg",
+      "score": {
+        "home": 5,
+        "away": 2
+      },
+      "raw": "hoffenheim 5 elversberg 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "sgv freiberg",
+      "away": "hoffenheim",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "sgv-freiberg 2 hoffenheim 3"
+    }
+  ]
+}

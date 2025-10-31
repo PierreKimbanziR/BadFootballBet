@@ -1,0 +1,198 @@
+{
+  "team": "augsbourg",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/fc-augsburg/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:15.456797",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "bochum",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "augsbourg 0 bochum 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "raw": "augsbourg 0 leipzig 6"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "cologne",
+      "away": "augsbourg",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "cologne 1 augsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "augsbourg 3 wolfsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "augsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "heidenheim 2 augsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "mayence",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "augsbourg 1 mayence 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "sankt pauli",
+      "away": "augsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "sankt-pauli 2 augsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "greuther fürth",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "augsbourg 1 greuther-fürth 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "bayern munich",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "augsbourg 2 bayern-munich 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "fribourg",
+      "away": "augsbourg",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "fribourg 1 augsbourg 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hallescher fc",
+      "away": "augsbourg",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "hallescher-fc 0 augsbourg 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "sunderland",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "augsbourg 0 sunderland 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "pise",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "augsbourg 2 pise 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "augsbourg 1 crystal-palace 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "augsbourg 1 crystal-palace 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "rw essen",
+      "away": "augsbourg",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "rw-essen 1 augsbourg 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "rw essen",
+      "away": "augsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "rw-essen 2 augsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "a lustenau",
+      "away": "augsbourg",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "a-lustenau 0 augsbourg 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "memmingen",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "augsbourg 4 memmingen 1"
+    }
+  ]
+}

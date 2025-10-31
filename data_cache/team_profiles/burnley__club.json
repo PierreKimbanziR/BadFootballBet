@@ -1,0 +1,42 @@
+{
+  "team": "burnley",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:36.239295",
+  "stats": {
+    "goals_for": 10,
+    "goals_against": 3,
+    "target_shots": 16,
+    "dribbles": 20,
+    "possession": 20,
+    "passing_accuracy": 20,
+    "center_accuracy": 11,
+    "tackles": 11,
+    "duels_won": 20
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 16
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

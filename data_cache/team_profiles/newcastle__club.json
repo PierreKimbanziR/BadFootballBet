@@ -1,0 +1,42 @@
+{
+  "team": "newcastle",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:15.141959",
+  "stats": {
+    "goals_for": 13,
+    "goals_against": 15,
+    "target_shots": 10,
+    "dribbles": 12,
+    "possession": 8,
+    "passing_accuracy": 12,
+    "center_accuracy": 11,
+    "tackles": 19,
+    "duels_won": 14
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 12
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

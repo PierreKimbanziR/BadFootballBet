@@ -1,0 +1,42 @@
+{
+  "team": "tottenham",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:19.299734",
+  "stats": {
+    "goals_for": 1,
+    "goals_against": 17,
+    "target_shots": 12,
+    "dribbles": 2,
+    "possession": 6,
+    "passing_accuracy": 6,
+    "center_accuracy": 11,
+    "tackles": 6,
+    "duels_won": 11
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 3
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

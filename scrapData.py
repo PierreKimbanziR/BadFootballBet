@@ -9,6 +9,9 @@ from selenium.webdriver.common.action_chains import ActionChains
 from teamData import *
 from cache_utils import load_last_matches, save_last_matches, cache_is_fresh, legacy_strings_from_cache
 from parsing_utils import parse_last_matches_from_lines
+from team_profile_cache import load_team_profile, save_team_profile, profile_is_fresh, merge_profile
+from head_to_head_cache import load_h2h, save_h2h, h2h_is_fresh
+from odds_cache import load_odds, save_odds, odds_is_fresh
 from selenium.webdriver.common.by import By
 
 from selenium import webdriver
@@ -221,6 +224,13 @@ def get_match_of_the_day(S):
 
 def get_head_to_head_result_of_two_teams(S,posTeam,team,team2):
     try:
+        # cache-first: return precomputed impact if fresh
+        try:
+            payload = load_h2h(team, team2)
+            if payload and h2h_is_fresh(payload) and payload.get("impact") is not None:
+                return payload["impact"]
+        except Exception:
+            pass
         team = team.replace("-"," ")
         team2 = team2.replace("-"," ")
         
@@ -338,15 +348,35 @@ def get_head_to_head_result_of_two_teams(S,posTeam,team,team2):
             pourcent_win = (nb_win/total)*100
             pourcent_loose = (nb_loose/total)*100
             if reverse == False:
-                return  - (percent_start + ((pourcent_win - 60)*0.375))
+                impact = - (percent_start + ((pourcent_win - 60)*0.375))
+                try:
+                    save_h2h(team, team2, {"scraped_at": datetime.now().isoformat(), "impact": impact})
+                except Exception:
+                    pass
+                return impact
             
-            return  (percent_start + ((pourcent_win - 60)*0.375))
+            impact =  (percent_start + ((pourcent_win - 60)*0.375))
+            try:
+                save_h2h(team, team2, {"scraped_at": datetime.now().isoformat(), "impact": impact})
+            except Exception:
+                pass
+            return impact
         else:
             pourcent_win = (nb_win/total)*100
             pourcent_loose = (nb_loose/total)*100
             if reverse == False:
-                return  (percent_start + ((pourcent_loose - 60)*0.375))        
-            return  -(percent_start + ((pourcent_loose - 60)*0.375))        
+                impact = (percent_start + ((pourcent_loose - 60)*0.375))        
+                try:
+                    save_h2h(team, team2, {"scraped_at": datetime.now().isoformat(), "impact": impact})
+                except Exception:
+                    pass
+                return impact
+            impact =  -(percent_start + ((pourcent_loose - 60)*0.375))        
+            try:
+                save_h2h(team, team2, {"scraped_at": datetime.now().isoformat(), "impact": impact})
+            except Exception:
+                pass
+            return impact
     except:
         print(f"flopppp {team},{team2} {posTeam}")
         import traceback
@@ -354,7 +384,7 @@ def get_head_to_head_result_of_two_teams(S,posTeam,team,team2):
         return 0
 
 
-def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False,*,use_cache: bool = True, force_refresh: bool = False, max_cache_age_hours: int = 12):
+def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False,*,use_cache: bool = True, force_refresh: bool = False, max_cache_age_hours: int = 12, ensure_count: bool = True, scroll_attempts: int = 20, scroll_pause_s: float = 0.8, include_prev_season: bool = True):
     
     years = ["2024","2025","2026"]
     all_url = print_file_info("teamUrl.txt").split("\n")
@@ -393,10 +423,76 @@ def Get_Last_X_Games_Result(S,team,posTeam,nbOfGameToAnalyze=20,National=False,*
     element = WebDriverWait(S.driver,15).until(
     EC.presence_of_element_located((By.XPATH, tabResultXpath)))
 
+    # Attempt to lazy-load older results by clicking show more and scrolling
+    if ensure_count:
+        try:
+            last_len = 0
+            for _ in range(scroll_attempts):
+                # try click buttons that may reveal more results
+                try:
+                    buttons = S.driver.find_elements(By.TAG_NAME, "button")
+                    for b in buttons:
+                        txt = (b.text or "").lower()
+                        if any(k in txt for k in ["plus", "more", "afficher", "+"]):
+                            try:
+                                b.click()
+                                time.sleep(0.5)
+                            except:
+                                pass
+                except:
+                    pass
+                try:
+                    S.driver.execute_script("arguments[0].scrollTop = arguments[0].scrollHeight", element)
+                except:
+                    # fallback to window scroll
+                    try:
+                        S.driver.execute_script("window.scrollTo(0, document.body.scrollHeight)")
+                    except:
+                        pass
+                time.sleep(scroll_pause_s)
+                txt = element.text
+                if len(txt) <= last_len:
+                    break
+                last_len = len(txt)
+        except:
+            pass
+
     lastXmatch = element.text
     lastXmatchSplit = lastXmatch.split("\n")
     team_l = team.lower()
     structured, legacy_list = parse_last_matches_from_lines(lastXmatchSplit, team_l, nbOfGameToAnalyze)
+    if len(legacy_list) == 0 and ensure_count and include_prev_season:
+        # try fallback on full calendar page to load more
+        try:
+            if National == False:
+                S.driver.get(f"{all_url[posTeam]}calendrier")
+            else:
+                S.driver.get(f"{national_team_list_url[national_team_list.index(team)]}/calendrier")
+            # basic scroll on body to load more entries
+            last_h = 0
+            for _ in range(scroll_attempts):
+                try:
+                    S.driver.execute_script("window.scrollTo(0, document.body.scrollHeight)")
+                except:
+                    pass
+                time.sleep(scroll_pause_s)
+                h = S.driver.execute_script("return document.body.scrollHeight")
+                if h and h == last_h:
+                    break
+                last_h = h
+            page_text = S.driver.find_element(By.TAG_NAME, "body").text
+            fallback_lines = page_text.split("\n")
+            structured2, legacy2 = parse_last_matches_from_lines(fallback_lines, team_l, nbOfGameToAnalyze)
+            # merge with de-dup
+            seen = set(legacy_list)
+            for r in legacy2:
+                if len(legacy_list) >= nbOfGameToAnalyze:
+                    break
+                if r not in seen:
+                    legacy_list.append(r)
+                    seen.add(r)
+        except:
+            pass
     if len(legacy_list) == 0:
         return []
     if len(legacy_list) > 20:
@@ -543,6 +639,20 @@ def get_odds(S,team1,team2,result,FirstResultOdd=False,TestDate=""):
     try:
         team1=team1.lower()
         team2=team2.lower()
+        # cache-first by pair/date and requested result
+        target_date = add_days_to_date(int(print_file_info("dayNb.txt"))) if len(TestDate) <= 3 else "01/02/2025"
+        # yyyymmdd key
+        try:
+            dd, mm, yyyy = target_date.split("/")
+            key_date = f"{yyyy}{mm}{dd}"
+        except:
+            key_date = datetime.now().strftime("%Y%m%d")
+        try:
+            payload = load_odds(team1, team2, key_date)
+            if payload and odds_is_fresh(payload) and payload.get("by_result") and payload["by_result"].get(result):
+                return payload["by_result"][result]
+        except Exception:
+            pass
         if FirstResultOdd == False:
             try:
                 S.driver.get(f"https://www.bing.com/search?q={team1}+{team2}+sporty+trader+&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=ok&sc=8-2&sk=&cvid=D452EBD3F49940C8A8A329E281AD7C4F&ghsh=0&ghacc=0&ghpl=")
@@ -631,19 +741,32 @@ def get_odds(S,team1,team2,result,FirstResultOdd=False,TestDate=""):
         #print("oooodddddssssss " , odds)
         
         odds1,odds2,odds3 = odds[0],odds[1],odds[2]
-        if result == "W":
-            odds = odds1
-            if reverse == True:
-                odds = odds3
-            return odds
-        if result == "D":
-            odds = odds2
-            return odds
-        if result == "L":
-            odds = odds3
-            if reverse == True:
-                odds = odds1
-            return odds
+        # prepare cache payload of final values per result for this call order
+        final_by_result = {}
+        # W
+        val = odds1
+        if reverse:
+            val = odds3
+        final_by_result["W"] = val
+        # D
+        final_by_result["D"] = odds2
+        # L
+        val = odds3
+        if reverse:
+            val = odds1
+        final_by_result["L"] = val
+        # persist
+        try:
+            save_odds(team1, team2, key_date, {
+                "team_a": team1,
+                "team_b": team2,
+                "date": target_date,
+                "scraped_at": datetime.now().isoformat(),
+                "by_result": final_by_result
+            })
+        except Exception:
+            pass
+        return final_by_result.get(result, "-999")
         #print("La cooteee " , odds)
         return "-999"
     except:
@@ -666,6 +789,9 @@ def Position_Of_A_Team_On_Its_League(S,team,national=False):
     data = teamData()
     if national:
         return 0
+    profile = load_team_profile(team, national=False)
+    if profile and profile_is_fresh(profile) and profile.get("league", {}).get("position") is not None:
+        return profile["league"]["position"]
     x = pos_league_team(team)
     try:
        S.driver.get(data.all_league_url[x])
@@ -678,6 +804,21 @@ def Position_Of_A_Team_On_Its_League(S,team,national=False):
             element = WebDriverWait(S.driver,2).until(
             EC.presence_of_element_located((By.XPATH, f"/html/body/div[4]/div[5]/div[1]/div[2]/div[2]/div/div/div/div[2]/div[2]/table/tbody/tr[{i}]/td[2]")))
             if team == element.text.lower().replace(" ","-"):
+                try:
+                    updated = merge_profile(profile, {
+                        "team": team,
+                        "national": False,
+                        "scraped_at": datetime.now().isoformat(),
+                        "league": {"position": i}
+                    }) if profile else {
+                        "team": team,
+                        "national": False,
+                        "scraped_at": datetime.now().isoformat(),
+                        "league": {"position": i}
+                    }
+                    save_team_profile(team, False, updated)
+                except Exception:
+                    pass
                 return i
         except:
             return -999
@@ -690,6 +831,9 @@ def convert_nb_to_100(nb,len_all_nb):
 def number_of_team_on_a_league(S,team):
     data = teamData()
     try:
+        profile = load_team_profile(team, national=False)
+        if profile and profile_is_fresh(profile) and profile.get("league", {}).get("teams_count") is not None:
+            return profile["league"]["teams_count"]
 
         x = pos_league_team(team)
         try:
@@ -704,6 +848,21 @@ def number_of_team_on_a_league(S,team):
                 EC.presence_of_element_located((By.XPATH, f"/html/body/div[4]/div[5]/div[1]/div[2]/div[2]/div/div/div/div[2]/div[2]/table/tbody/tr[{i}]/td[2]")))
                 nb=nb+1
             except:
+                try:
+                    updated = merge_profile(profile, {
+                        "team": team,
+                        "national": False,
+                        "scraped_at": datetime.now().isoformat(),
+                        "league": {"teams_count": nb}
+                    }) if profile else {
+                        "team": team,
+                        "national": False,
+                        "scraped_at": datetime.now().isoformat(),
+                        "league": {"teams_count": nb}
+                    }
+                    save_team_profile(team, False, updated)
+                except Exception:
+                    pass
                 return nb
 
         
@@ -844,6 +1003,15 @@ def get_url_of_national_team(S,team):
 
 def get_starting_xi_of_a_team(S,team_url,national=False):
     try:
+        # cache-first squad
+        try:
+            team = team_url.split("/")[-3].replace("-"," ") if team_url.endswith("/") else team_url.split("/")[-2].replace("-"," ")
+        except:
+            team = ""
+        if team:
+            profile = load_team_profile(team, national)
+            if profile and profile_is_fresh(profile) and profile.get("squad", {}).get("starting_xi"):
+                return [p.lower() for p in profile["squad"]["starting_xi"]]
         if national:
             S.driver.get(team_url.replace("/calendrier","")+"/effectif/"+"#tabMainFormation")
         else:
@@ -859,12 +1027,33 @@ def get_starting_xi_of_a_team(S,team_url,national=False):
             list_of_players.append(player.text.lower())
     
 
+        # persist in profile cache
+        try:
+            payload = merge_profile(profile if team else None, {
+                "team": team,
+                "national": bool(national),
+                "scraped_at": datetime.now().isoformat(),
+                "squad": {"starting_xi": list_of_players}
+            }) if team else None
+            if payload is not None:
+                save_team_profile(team, national, payload)
+        except Exception:
+            pass
         return list_of_players
     except:
         return [None]
 
 def get_unavaible_player_of_a_team(S,team_url,national=False):
     try:
+        # cache-first unavailable
+        try:
+            team = team_url.split("/")[-3].replace("-"," ") if team_url.endswith("/") else team_url.split("/")[-2].replace("-"," ")
+        except:
+            team = ""
+        if team:
+            profile = load_team_profile(team, national)
+            if profile and profile_is_fresh(profile) and profile.get("squad", {}).get("unavailable"):
+                return [p.lower() for p in profile["squad"]["unavailable"]]
         if national:
             S.driver.get(team_url.replace("/calendrier","")+"/effectif")
         else:
@@ -915,6 +1104,18 @@ def get_unavaible_player_of_a_team(S,team_url,national=False):
                 list_of_players.append(player.text.lower())
 
         list_of_players = list(set(list_of_players))
+        # persist in profile cache
+        try:
+            payload = merge_profile(profile if team else None, {
+                "team": team,
+                "national": bool(national),
+                "scraped_at": datetime.now().isoformat(),
+                "squad": {"unavailable": list_of_players}
+            }) if team else None
+            if payload is not None:
+                save_team_profile(team, national, payload)
+        except Exception:
+            pass
         return list_of_players    
     except:
         return []
@@ -996,33 +1197,81 @@ def good_tackle_on_league(S,team_url):
 def score_of_team_based_on_stat(S,team_url,team,more_stat=False):
     try:
         data = teamData()
-        goal_scored = goal_scored_on_league(S,team_url)
-        if goal_scored == None:
-            return 0
-        goal_conced = goal_conceded_on_league(S,team_url)
-        if goal_conced == None:
-            return 0
-        target_shot = target_shot_on_league(S,team_url)
-        if target_shot == None:
-            return 0
-        dribble = dribble_on_league(S,team_url)
-        if dribble == None:
-            return 0
-        possession = possession_on_league(S,team_url)
-        if possession == None:
-            return 0
-        passing_accuracy = passing_accuracy_on_league(S,team_url)
-        if passing_accuracy == None:
-            return 0
-        center_accuracy = center_accuracy_on_league(S,team_url)
-        if center_accuracy == None:
-            return 0
-        good_tackle = good_tackle_on_league(S,team_url)
-        if good_tackle == None:
-            return 0
-        duel_won = duel_won_on_league(S,team_url)
-        if duel_won == None:
-            return 0
+        profile = load_team_profile(team, national=False)
+        if profile and profile_is_fresh(profile) and profile.get("stats"):
+            stats_blk = profile["stats"]
+            goal_scored = stats_blk.get("goals_for")
+            goal_conced = stats_blk.get("goals_against")
+            target_shot = stats_blk.get("target_shots")
+            dribble = stats_blk.get("dribbles")
+            possession = stats_blk.get("possession")
+            passing_accuracy = stats_blk.get("passing_accuracy")
+            center_accuracy = stats_blk.get("center_accuracy")
+            good_tackle = stats_blk.get("tackles")
+            duel_won = stats_blk.get("duels_won")
+        else:
+            goal_scored = goal_scored_on_league(S,team_url)
+            if goal_scored == None:
+                return 0
+            goal_conced = goal_conceded_on_league(S,team_url)
+            if goal_conced == None:
+                return 0
+            target_shot = target_shot_on_league(S,team_url)
+            if target_shot == None:
+                return 0
+            dribble = dribble_on_league(S,team_url)
+            if dribble == None:
+                return 0
+            possession = possession_on_league(S,team_url)
+            if possession == None:
+                return 0
+            passing_accuracy = passing_accuracy_on_league(S,team_url)
+            if passing_accuracy == None:
+                return 0
+            center_accuracy = center_accuracy_on_league(S,team_url)
+            if center_accuracy == None:
+                return 0
+            good_tackle = good_tackle_on_league(S,team_url)
+            if good_tackle == None:
+                return 0
+            duel_won = duel_won_on_league(S,team_url)
+            if duel_won == None:
+                return 0
+            updated = merge_profile(profile, {
+                "team": team,
+                "national": False,
+                "scraped_at": datetime.now().isoformat(),
+                "stats": {
+                    "goals_for": goal_scored,
+                    "goals_against": goal_conced,
+                    "target_shots": target_shot,
+                    "dribbles": dribble,
+                    "possession": possession,
+                    "passing_accuracy": passing_accuracy,
+                    "center_accuracy": center_accuracy,
+                    "tackles": good_tackle,
+                    "duels_won": duel_won,
+                }
+            }) if profile else {
+                "team": team,
+                "national": False,
+                "scraped_at": datetime.now().isoformat(),
+                "stats": {
+                    "goals_for": goal_scored,
+                    "goals_against": goal_conced,
+                    "target_shots": target_shot,
+                    "dribbles": dribble,
+                    "possession": possession,
+                    "passing_accuracy": passing_accuracy,
+                    "center_accuracy": center_accuracy,
+                    "tackles": good_tackle,
+                    "duels_won": duel_won,
+                }
+            }
+            try:
+                save_team_profile(team, False, updated)
+            except Exception:
+                pass
         nb_of_team_on_league = number_of_team_on_a_league(S,team)
         if nb_of_team_on_league == -1:
             return 0

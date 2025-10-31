@@ -1,0 +1,158 @@
+{
+  "team": "hambourg",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/hambourg-sv/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:12.989778",
+  "matches": [
+    {
+      "period": "janvier 2025",
+      "home": "heidenheim",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "heidenheim 0 hambourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hambourg",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "hambourg 0 wolfsbourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leipzig",
+      "away": "hambourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "leipzig 2 hambourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hambourg",
+      "away": "mayence",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "hambourg 4 mayence 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "union berlin",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "union-berlin 0 hambourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hambourg",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "hambourg 2 heidenheim 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "bayern munich",
+      "away": "hambourg",
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "raw": "bayern-munich 5 hambourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hambourg",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "hambourg 0 sankt-pauli 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "m'gladbach",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "m'gladbach 0 hambourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "pirmasens",
+      "away": "hambourg",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "pirmasens 1 hambourg 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "majorque",
+      "away": "hambourg",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "majorque 2 hambourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sturm",
+      "away": "hambourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "sturm 2 hambourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "copenhague",
+      "away": "hambourg",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "copenhague 1 hambourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "vfb oldenburg",
+      "away": "hambourg",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "vfb-oldenburg 1 hambourg 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "steaua",
+      "away": "hambourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "steaua 2 hambourg 1"
+    }
+  ]
+}

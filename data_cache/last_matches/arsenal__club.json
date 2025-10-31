@@ -1,0 +1,108 @@
+{
+  "team": "arsenal",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/arsenal/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:28.461881",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "brighton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "arsenal 2 brighton 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "arsenal 1 crystal-palace 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "atlético",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "arsenal 4 atlético 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "fulham",
+      "away": "arsenal",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "fulham 0 arsenal 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "west ham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "arsenal 2 west-ham 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "olympiakos",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "arsenal 2 olympiakos 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "arsenal",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "newcastle 1 arsenal 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "port vale",
+      "away": "arsenal",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "port-vale 0 arsenal 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "man city",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "arsenal 1 man-city 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "bilbao",
+      "away": "arsenal",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "bilbao 0 arsenal 2"
+    }
+  ]
+}

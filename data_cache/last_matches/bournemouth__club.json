@@ -1,0 +1,108 @@
+{
+  "team": "bournemouth",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/bournemouth/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:31.365304",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "nottingham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "bournemouth 2 nottingham 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "crystal palace",
+      "away": "bournemouth",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "crystal-palace 3 bournemouth 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "fulham",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "bournemouth 3 fulham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "leeds",
+      "away": "bournemouth",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "leeds 2 bournemouth 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "newcastle",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "bournemouth 0 newcastle 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "brighton",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "bournemouth 2 brighton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "tottenham",
+      "away": "bournemouth",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "tottenham 0 bournemouth 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "brentford",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "bournemouth 0 brentford 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "wolverhampton",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "bournemouth 1 wolverhampton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "liverpool",
+      "away": "bournemouth",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "raw": "liverpool 4 bournemouth 2"
+    }
+  ]
+}

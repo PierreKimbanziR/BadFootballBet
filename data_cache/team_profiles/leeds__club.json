@@ -1,0 +1,42 @@
+{
+  "team": "leeds",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:10.882268",
+  "stats": {
+    "goals_for": 13,
+    "goals_against": 6,
+    "target_shots": 12,
+    "dribbles": 17,
+    "possession": 14,
+    "passing_accuracy": 10,
+    "center_accuracy": 1,
+    "tackles": 4,
+    "duels_won": 6
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 15
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "team": "brentford",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/brentford-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:57.717735",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "grimsby",
+      "away": "brentford",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "grimsby 0 brentford 5"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "liverpool",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "brentford 3 liverpool 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "west ham",
+      "away": "brentford",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "west-ham 0 brentford 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "man city",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "brentford 0 man-city 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "man united",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "brentford 3 man-united 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "brentford",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "fulham 3 brentford 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "aston villa",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "brentford 1 aston-villa 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "chelsea",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "brentford 2 chelsea 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "brentford",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "sunderland 2 brentford 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "brentford",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "bournemouth 0 brentford 2"
+    }
+  ]
+}

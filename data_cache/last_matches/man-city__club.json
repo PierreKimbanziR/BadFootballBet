@@ -1,0 +1,108 @@
+{
+  "team": "man-city",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/manchester-city/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:40.196575",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "swansea",
+      "away": "man city",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "swansea 1 man-city 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "aston villa",
+      "away": "man city",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "aston-villa 1 man-city 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "villarreal",
+      "away": "man city",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "villarreal 0 man-city 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "man city",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "man-city 2 everton 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "brentford",
+      "away": "man city",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "brentford 0 man-city 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "monaco",
+      "away": "man city",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "monaco 2 man-city 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "man city",
+      "away": "burnley",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "man-city 5 burnley 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "huddersfield",
+      "away": "man city",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "huddersfield 0 man-city 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "man city",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "arsenal 1 man-city 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "man city",
+      "away": "naples",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "man-city 2 naples 0"
+    }
+  ]
+}

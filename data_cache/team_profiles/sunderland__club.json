@@ -1,0 +1,41 @@
+{
+  "team": "sunderland",
+  "national": false,
+  "scraped_at": "2025-10-30T21:41:54.941216",
+  "stats": {
+    "goals_for": 12,
+    "goals_against": 17,
+    "target_shots": 20,
+    "dribbles": 16,
+    "possession": 17,
+    "passing_accuracy": 16,
+    "center_accuracy": 16,
+    "tackles": 12,
+    "duels_won": 6
+  },
+  "league": {
+    "teams_count": 20
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

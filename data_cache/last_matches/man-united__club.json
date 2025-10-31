@@ -1,0 +1,108 @@
+{
+  "team": "man-united",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/manchester-united/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:43.098143",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "brighton",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "raw": "man-united 4 brighton 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "liverpool",
+      "away": "man united",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "liverpool 1 man-united 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "sunderland",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "man-united 2 sunderland 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "brentford",
+      "away": "man united",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "brentford 3 man-united 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "chelsea",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "man-united 2 chelsea 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "man city",
+      "away": "man united",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "man-city 3 man-united 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "burnley",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "man-united 3 burnley 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "grimsby",
+      "away": "man united",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "grimsby 2 man-united 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "fulham",
+      "away": "man united",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "fulham 1 man-united 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "arsenal",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "man-united 0 arsenal 1"
+    }
+  ]
+}

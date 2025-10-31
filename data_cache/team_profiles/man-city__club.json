@@ -1,0 +1,41 @@
+{
+  "team": "man-city",
+  "national": false,
+  "scraped_at": "2025-10-30T21:42:00.451214",
+  "stats": {
+    "goals_for": 1,
+    "goals_against": 17,
+    "target_shots": 4,
+    "dribbles": 1,
+    "possession": 3,
+    "passing_accuracy": 1,
+    "center_accuracy": 6,
+    "tackles": 18,
+    "duels_won": 10
+  },
+  "league": {
+    "teams_count": 20
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "team": "everton",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:44.746651",
+  "stats": {
+    "goals_for": 13,
+    "goals_against": 11,
+    "target_shots": 16,
+    "dribbles": 7,
+    "possession": 16,
+    "passing_accuracy": 16,
+    "center_accuracy": 11,
+    "tackles": 7,
+    "duels_won": 1
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 14
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

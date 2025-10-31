@@ -1,0 +1,108 @@
+{
+  "team": "crystal-palace",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/crystal-palace-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:54.846105",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "crystal palace",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "liverpool 0 crystal-palace 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "arsenal 1 crystal-palace 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "aek larnaca",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "crystal-palace 0 aek-larnaca 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "bournemouth",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "crystal-palace 3 bournemouth 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "everton",
+      "away": "crystal palace",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "everton 2 crystal-palace 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "dynamo kiev",
+      "away": "crystal palace",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "dynamo-kiev 0 crystal-palace 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "liverpool",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "crystal-palace 2 liverpool 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "west ham",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "west-ham 1 crystal-palace 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "millwall",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "crystal-palace 1 millwall 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "sunderland",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "crystal-palace 0 sunderland 0"
+    }
+  ]
+}

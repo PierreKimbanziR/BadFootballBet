@@ -1,0 +1,42 @@
+{
+  "team": "liverpool",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:32.015434",
+  "stats": {
+    "goals_for": 4,
+    "goals_against": 6,
+    "target_shots": 5,
+    "dribbles": 8,
+    "possession": 1,
+    "passing_accuracy": 6,
+    "center_accuracy": 10,
+    "tackles": 13,
+    "duels_won": 9
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 7
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

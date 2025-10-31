@@ -1,0 +1,158 @@
+{
+  "team": "heidenheim",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/1-fc-heidenheim-1846/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:17.877777",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "heidenheim 0 hambourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hoffenheim",
+      "away": "heidenheim",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "hoffenheim 3 heidenheim 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "brême",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "heidenheim 2 brême 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "greuther fürth",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "heidenheim 0 greuther-fürth 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "stuttgart",
+      "away": "heidenheim",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "stuttgart 1 heidenheim 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "augsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "heidenheim 2 augsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hambourg",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "hambourg 2 heidenheim 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "dortmund",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "heidenheim 0 dortmund 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "kaiserslautern",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "kaiserslautern 2 heidenheim 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "leipzig",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leipzig 2 heidenheim 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "heidenheim 1 wolfsbourg 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "bahlingen",
+      "away": "heidenheim",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "bahlingen 0 heidenheim 5"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "parme",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "heidenheim 2 parme 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "ingolstadt",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "ingolstadt 2 heidenheim 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "wacker",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "heidenheim 2 wacker 0"
+    }
+  ]
+}

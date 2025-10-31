@@ -1,0 +1,188 @@
+{
+  "team": "stuttgart",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/vfb-stuttgart-1893/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:00.281312",
+  "matches": [
+    {
+      "period": "janvier 2025",
+      "home": "mayence",
+      "away": "stuttgart",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "mayence 0 stuttgart 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "mayence",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "stuttgart 2 mayence 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "fenerbahce",
+      "away": "stuttgart",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "fenerbahce 1 stuttgart 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "wolfsbourg",
+      "away": "stuttgart",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "wolfsbourg 0 stuttgart 3"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "heidenheim",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "stuttgart 1 heidenheim 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "bâle",
+      "away": "stuttgart",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "bâle 2 stuttgart 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "stuttgart",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "cologne 1 stuttgart 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "celta vigo",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "stuttgart 2 celta-vigo 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "sankt pauli",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "stuttgart 2 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "fribourg",
+      "away": "stuttgart",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "fribourg 3 stuttgart 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "großaspach",
+      "away": "stuttgart",
+      "score": {
+        "home": 2,
+        "away": 6
+      },
+      "raw": "großaspach 2 stuttgart 6"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "m'gladbach",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "stuttgart 1 m'gladbach 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "brunswick",
+      "away": "stuttgart",
+      "score": {
+        "home": 4,
+        "away": 4
+      },
+      "raw": "brunswick 4 stuttgart 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "union berlin",
+      "away": "stuttgart",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "union-berlin 2 stuttgart 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "stuttgart 1 bayern-munich 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "bologne",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "stuttgart 0 bologne 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "fellbach",
+      "away": "stuttgart",
+      "score": {
+        "home": 1,
+        "away": 7
+      },
+      "raw": "fellbach 1 stuttgart 7"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "ajax",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "stuttgart 2 ajax 2"
+    }
+  ]
+}

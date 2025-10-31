@@ -1,0 +1,42 @@
+{
+  "team": "wolverhampton",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:27.783864",
+  "stats": {
+    "goals_for": 18,
+    "goals_against": 2,
+    "target_shots": 12,
+    "dribbles": 10,
+    "possession": 10,
+    "passing_accuracy": 12,
+    "center_accuracy": 5,
+    "tackles": 2,
+    "duels_won": 2
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 20
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "team": "west-ham",
+  "national": false,
+  "scraped_at": "2025-10-30T21:53:51.044876",
+  "stats": {
+    "goals_for": 18,
+    "goals_against": 1,
+    "target_shots": 15,
+    "dribbles": 13,
+    "possession": 15,
+    "passing_accuracy": 10,
+    "center_accuracy": 8,
+    "tackles": 20,
+    "duels_won": 16
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 19
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "team": "liverpool",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/liverpool/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:46.024736",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "crystal palace",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "liverpool 0 crystal-palace 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "brentford",
+      "away": "liverpool",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "brentford 3 liverpool 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "francfort",
+      "away": "liverpool",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "raw": "francfort 1 liverpool 5"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "man united",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "liverpool 1 man-united 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "liverpool",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "chelsea 2 liverpool 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "galatasaray",
+      "away": "liverpool",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "galatasaray 1 liverpool 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "crystal palace",
+      "away": "liverpool",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "crystal-palace 2 liverpool 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "southampton",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "liverpool 2 southampton 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "liverpool 2 everton 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "liverpool",
+      "away": "atlético",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "liverpool 3 atlético 2"
+    }
+  ]
+}

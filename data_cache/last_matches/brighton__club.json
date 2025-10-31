@@ -1,0 +1,108 @@
+{
+  "team": "brighton",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/brighton-hove-albion-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:03.545143",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "arsenal",
+      "away": "brighton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "arsenal 2 brighton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "brighton",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "raw": "man-united 4 brighton 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "brighton",
+      "away": "newcastle",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "brighton 2 newcastle 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "brighton",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "wolverhampton 1 brighton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "chelsea",
+      "away": "brighton",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "chelsea 1 brighton 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "barnsley",
+      "away": "brighton",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "raw": "barnsley 0 brighton 6"
+    },
+    {
+      "period": "août 2025",
+      "home": "brighton",
+      "away": "tottenham",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "brighton 2 tottenham 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "bournemouth",
+      "away": "brighton",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "bournemouth 2 brighton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "brighton",
+      "away": "man city",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "brighton 2 man-city 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "oxford",
+      "away": "brighton",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "raw": "oxford 0 brighton 6"
+    }
+  ]
+}

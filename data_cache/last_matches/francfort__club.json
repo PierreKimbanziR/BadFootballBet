@@ -1,0 +1,208 @@
+{
+  "team": "francfort",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/eintracht-francfort/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:04.055744",
+  "matches": [
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "dortmund",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "francfort 1 dortmund 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "sankt pauli",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "francfort 2 sankt-pauli 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "liverpool",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "raw": "francfort 1 liverpool 5"
+    },
+    {
+      "period": "mars 2025",
+      "home": "fribourg",
+      "away": "francfort",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "fribourg 2 francfort 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "bayern munich",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "francfort 0 bayern-munich 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "atlético",
+      "away": "francfort",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "atlético 5 francfort 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "francfort",
+      "score": {
+        "home": 4,
+        "away": 6
+      },
+      "raw": "m'gladbach 4 francfort 6"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "union berlin",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "francfort 3 union-berlin 4"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "galatasaray",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "francfort 5 galatasaray 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "leverkusen",
+      "away": "francfort",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "leverkusen 3 francfort 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "hoffenheim",
+      "away": "francfort",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "hoffenheim 1 francfort 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "francfort 4 brême 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "engers",
+      "away": "francfort",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "engers 0 francfort 5"
+    },
+    {
+      "period": "mars 2025",
+      "home": "fulham",
+      "away": "francfort",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "fulham 1 francfort 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "philadelphie",
+      "away": "francfort",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "philadelphie 2 francfort 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "louisville",
+      "away": "francfort",
+      "score": {
+        "home": 2,
+        "away": 5
+      },
+      "raw": "louisville 2 francfort 5"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "aston villa",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "francfort 2 aston-villa 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "fsv frankfurt",
+      "away": "francfort",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "fsv-frankfurt 2 francfort 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "weimar",
+      "away": "francfort",
+      "score": {
+        "home": 1,
+        "away": 7
+      },
+      "raw": "weimar 1 francfort 7"
+    },
+    {
+      "period": "mars 2025",
+      "home": "francfort",
+      "away": "großaspach",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "francfort 0 großaspach 1"
+    }
+  ]
+}

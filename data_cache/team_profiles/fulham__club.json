@@ -1,0 +1,42 @@
+{
+  "team": "fulham",
+  "national": false,
+  "scraped_at": "2025-10-30T21:53:46.803821",
+  "stats": {
+    "goals_for": 13,
+    "goals_against": 6,
+    "target_shots": 16,
+    "dribbles": 13,
+    "possession": 12,
+    "passing_accuracy": 8,
+    "center_accuracy": 11,
+    "tackles": 8,
+    "duels_won": 17
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 17
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

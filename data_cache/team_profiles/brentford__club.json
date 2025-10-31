@@ -1,0 +1,42 @@
+{
+  "team": "brentford",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:23.489961",
+  "stats": {
+    "goals_for": 8,
+    "goals_against": 6,
+    "target_shots": 7,
+    "dribbles": 10,
+    "possession": 19,
+    "passing_accuracy": 18,
+    "center_accuracy": 2,
+    "tackles": 14,
+    "duels_won": 13
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 11
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "team": "aston-villa",
+  "national": false,
+  "scraped_at": "2025-10-30T21:42:16.788691",
+  "stats": {
+    "goals_for": 13,
+    "goals_against": 15,
+    "target_shots": 16,
+    "dribbles": 18,
+    "possession": 5,
+    "passing_accuracy": 3,
+    "center_accuracy": 16,
+    "tackles": 14,
+    "duels_won": 19
+  },
+  "league": {
+    "teams_count": 20
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

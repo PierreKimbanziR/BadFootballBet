@@ -1,0 +1,208 @@
+{
+  "team": "union-berlin",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/1-fc-union-berlin/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:09.059853",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "bielefeld",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "union-berlin 2 bielefeld 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "brême",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "brême 1 union-berlin 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "m'gladbach",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "union-berlin 3 m'gladbach 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "luckenwalde",
+      "away": "union berlin",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "luckenwalde 0 union-berlin 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "leverkusen",
+      "away": "union berlin",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leverkusen 2 union-berlin 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "union-berlin 0 hambourg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "francfort",
+      "away": "union berlin",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "francfort 3 union-berlin 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "hoffenheim",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "union-berlin 2 hoffenheim 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "altglienicke",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "altglienicke 1 union-berlin 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "dortmund",
+      "away": "union berlin",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "dortmund 3 union-berlin 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "stuttgart",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "union-berlin 2 stuttgart 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "gütersloh",
+      "away": "union berlin",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "gütersloh 0 union-berlin 5"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "olympiakos",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "union-berlin 0 olympiakos 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "union berlin",
+      "away": "espanyol",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "union-berlin 0 espanyol 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "schweinfurt",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "schweinfurt 1 union-berlin 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "greuther fürth",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "greuther-fürth 1 union-berlin 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "rapid",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "rapid 1 union-berlin 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "lask",
+      "away": "union berlin",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "lask 0 union-berlin 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "gw ahrensfelde",
+      "away": "union berlin",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "gw-ahrensfelde 0 union-berlin 5"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "bsc süd",
+      "away": "union berlin",
+      "score": {
+        "home": 1,
+        "away": 9
+      },
+      "raw": "bsc-süd 1 union-berlin 9"
+    }
+  ]
+}

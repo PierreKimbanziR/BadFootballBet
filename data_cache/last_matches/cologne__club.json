@@ -1,0 +1,188 @@
+{
+  "team": "cologne",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/1-fc-cologne/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:06.577736",
+  "matches": [
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "cologne 1 bayern-munich 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "dortmund",
+      "away": "cologne",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "dortmund 1 cologne 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "augsbourg",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "cologne 1 augsbourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hoffenheim",
+      "away": "cologne",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "hoffenheim 0 cologne 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "stuttgart",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "cologne 1 stuttgart 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leipzig",
+      "away": "cologne",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "leipzig 3 cologne 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "wolfsbourg",
+      "away": "cologne",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "wolfsbourg 3 cologne 3"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sw essen",
+      "away": "cologne",
+      "score": {
+        "home": 1,
+        "away": 9
+      },
+      "raw": "sw-essen 1 cologne 9"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "fribourg",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "cologne 4 fribourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "mayence",
+      "away": "cologne",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "mayence 0 cologne 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "ratisbonne",
+      "away": "cologne",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "ratisbonne 1 cologne 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "atalanta",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "cologne 4 atalanta 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "siegburger sv",
+      "away": "cologne",
+      "score": {
+        "home": 0,
+        "away": 7
+      },
+      "raw": "siegburger-sv 0 cologne 7"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "leicester",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "cologne 3 leicester 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "fortuna köln",
+      "away": "cologne",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "fortuna-köln 2 cologne 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "bergisch gladb",
+      "away": "cologne",
+      "score": {
+        "home": 1,
+        "away": 7
+      },
+      "raw": "bergisch-gladb 1 cologne 7"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "verl",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "cologne 1 verl 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "cologne",
+      "away": "viktoria col",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "cologne 3 viktoria-col 2"
+    }
+  ]
+}

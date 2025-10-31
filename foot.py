@@ -1,6 +1,8 @@
 from posixpath import split
 from scrapData import * 
 from teamData import *
+import importlib
+import argparse
 
 S = Scraper()
 data = teamData()
@@ -1166,9 +1168,248 @@ def team_vs_team(team1,team2,nbOfGameToAnalyze,national=False,random_game=False)
     end = time.time()
     #print(end - start)
 
+def input_yes_no(prompt: str, default_yes: bool = True) -> bool:
+    d = "Y/n" if default_yes else "y/N"
+    ans = input(f"{prompt} ({d}): ").strip().lower()
+    if not ans:
+        return default_yes
+    return ans.startswith("y")
+
+
+def choose_country_index() -> int:
+    for i in range(len(data.country_of_the_team)):
+        print(f"{i+1}. {data.country_of_the_team[i]}")
+    country_nb = input(f"Country (1-{len(data.country_of_the_team)}): ")
+    check_data_entered_is_good(country_nb , len(data.country_of_the_team))
+    return int(country_nb)
+
+
+def cache_utilities_menu():
+    print("1. Build last matches cache for a team")
+    print("2. Build team profiles cache for a country")
+    print("3. Build head-to-head cache for a country")
+    print("4. Build all (profiles + last matches) for a country")
+    print("5. Back")
+    choice = input(": ").strip()
+    check_data_entered_is_good(choice,5)
+
+    if int(choice) == 1:
+        # League or National
+        is_national = input_yes_no("Is this a national team?", False)
+        games = input("How many games to cache? (1-20, default 20): ").strip()
+        if not games:
+            games = "20"
+        check_data_entered_is_good(games,20)
+        force_refresh = input_yes_no("Force refresh?", False)
+
+        if is_national:
+            national_team_list = print_file_info("nationalTeam.txt").lower().split("\n")
+            for i, t in enumerate(national_team_list):
+                if t:
+                    print(f"{i+1}. {t}")
+            idx = int(input(f"Choose your team (1-{len(national_team_list)}): ")) - 1
+            check_data_entered_is_good(idx+1, len(national_team_list))
+            team = national_team_list[idx]
+            S = Scraper()
+            res = Get_Last_X_Games_Result(S, team, 0, int(games), True, use_cache=True, force_refresh=force_refresh)
+            print(res)
+        else:
+            team = choose_a_team(1).replace(" ","-")
+            allTeamTxt = print_file_info("allteam.txt").lower().split("\n")
+            pos = allTeamTxt.index(team.lower())
+            S = Scraper()
+            res = Get_Last_X_Games_Result(S, team, pos, int(games), False, use_cache=True, force_refresh=force_refresh)
+            print(res)
+        return
+
+    if int(choice) == 2:
+        country_index = choose_country_index()
+        force_refresh = input_yes_no("Force refresh?", False)
+        max_age = input("Max profile cache age hours (default 24): ").strip()
+        if not max_age:
+            max_age = "24"
+        mod = importlib.import_module("build_team_profiles_cache")
+        mod.build_profiles_for_country(country_index, force_refresh, int(max_age))
+        return
+
+    if int(choice) == 3:
+        country_index = choose_country_index()
+        max_pairs = input("Max pairs (empty for all): ").strip()
+        if not max_pairs:
+            max_pairs_val = None
+        else:
+            max_pairs_val = int(max_pairs)
+        mod = importlib.import_module("build_head_to_head_cache")
+        mod.build_h2h_for_country(country_index, max_pairs_val)
+        return
+
+    if int(choice) == 4:
+        country_index = choose_country_index()
+        games = input("How many games to cache per team? (1-20, default 20): ").strip()
+        if not games:
+            games = "20"
+        check_data_entered_is_good(games,20)
+        force_refresh = input_yes_no("Force refresh?", False)
+        include_h2h = input_yes_no("Also build Head-to-Head cache?", False)
+        # profiles first
+        modp = importlib.import_module("build_team_profiles_cache")
+        modp.build_profiles_for_country(country_index, force_refresh, 24)
+        # last matches next using existing builder for matches by country if present, else per-team loop
+        try:
+            modm = importlib.import_module("build_last_matches_cache")
+            modm.build_cache_for_country(country_index, int(games), force_refresh, 12)
+        except Exception:
+            # fallback per-team loop using existing helpers
+            S = Scraper()
+            teams = get_team_of_a_league(S, country_index - 1)
+            allTeamTxt = print_file_info("allteam.txt").lower().split("\n")
+            for t in teams:
+                if not t:
+                    continue
+                try:
+                    pos = allTeamTxt.index(t.lower())
+                except:
+                    continue
+                Get_Last_X_Games_Result(S, t, pos, int(games), False, use_cache=True, force_refresh=force_refresh)
+        # optional H2H
+        if include_h2h:
+            try:
+                modh = importlib.import_module("build_head_to_head_cache")
+                modh.build_h2h_for_country(country_index, None)
+            except Exception:
+                pass
+        return
+
+    return
+
+
 reset_file("ckk.txt")
-choose = input(f"1. National Team \n2. League team \n3. Exit\n:")
-check_data_entered_is_good(choose,3)
+parser = argparse.ArgumentParser(add_help=False)
+parser.add_argument("command", nargs="?")
+parser.add_argument("--country-index")
+parser.add_argument("--games")
+parser.add_argument("--include-h2h", action="store_true")
+parser.add_argument("--include-odds", action="store_true")
+parser.add_argument("--home")
+parser.add_argument("--away")
+parser.add_argument("--date")
+parser.add_argument("--count")
+args, unknown = parser.parse_known_args()
+
+if args.command == "dataset:build":
+    ci = int(args.__dict__.get("--country-index") or args.country_index or 1)
+    games = int(args.__dict__.get("--games") or args.games or 20)
+    # profiles
+    modp = importlib.import_module("build_team_profiles_cache")
+    modp.build_profiles_for_country(ci, True, 24)
+    # last matches
+    try:
+        modm = importlib.import_module("build_last_matches_cache")
+        modm.build_cache_for_country(ci, games, True, 12)
+    except Exception:
+        pass
+    # optional H2H
+    if args.include_h2h:
+        try:
+            modh = importlib.import_module("build_head_to_head_cache")
+            modh.build_h2h_for_country(ci, None)
+        except Exception:
+            pass
+    print("Dataset build complete")
+    quit()
+
+if args.command == "predict:match":
+    from compute.engine import compute_match_prediction_offline
+    home = args.__dict__.get("--home") or args.home
+    away = args.__dict__.get("--away") or args.away
+    date = args.__dict__.get("--date") or args.date
+    if not home or not away:
+        print("--home and --away are required")
+        quit()
+    res = compute_match_prediction_offline(home, away, count=20, national=False, date_yyyymmdd=date)
+    print(res)
+    quit()
+
+if args.command == "backtest:match":
+    from compute.engine import compute_match_prediction_offline
+    from cache_utils import load_last_matches, legacy_strings_from_cache
+    home = args.__dict__.get("--home") or args.home
+    away = args.__dict__.get("--away") or args.away
+    count = int(args.__dict__.get("--count") or args.__dict__.get("--games") or 19)
+    if not home or not away:
+        print("--home and --away are required")
+        quit()
+    
+    home_l = home.lower()
+    away_l = away.lower()
+    
+    # Get actual result from most recent match (check both teams' caches)
+    actual_result = None
+    for team, team_l in [(home_l, home_l), (away_l, away_l)]:
+        payload = load_last_matches(team, national=False)
+        if payload:
+            matches = payload.get("matches", [])
+            if matches:
+                most_recent = matches[0]  # First match is most recent
+                most_recent_home = most_recent.get("home", "").lower().replace(" ", "-")
+                most_recent_away = most_recent.get("away", "").lower().replace(" ", "-")
+                # Check if this is the match we're backtesting
+                if (most_recent_home == home_l and most_recent_away == away_l) or \
+                   (most_recent_home == away_l and most_recent_away == home_l):
+                    score = most_recent.get("score", {})
+                    actual_result = {
+                        "home": most_recent.get("home", ""),
+                        "away": most_recent.get("away", ""),
+                        "home_score": score.get("home", 0),
+                        "away_score": score.get("away", 0),
+                    }
+                    # Determine actual outcome from perspective of 'home' team
+                    if most_recent_home == home_l:
+                        if score.get("home", 0) > score.get("away", 0):
+                            actual_result["outcome"] = "H"
+                        elif score.get("home", 0) < score.get("away", 0):
+                            actual_result["outcome"] = "A"
+                        else:
+                            actual_result["outcome"] = "D"
+                    else:
+                        if score.get("away", 0) > score.get("home", 0):
+                            actual_result["outcome"] = "H"
+                        elif score.get("away", 0) < score.get("home", 0):
+                            actual_result["outcome"] = "A"
+                        else:
+                            actual_result["outcome"] = "D"
+                    break  # Found it, stop searching
+    
+    # Run backtest prediction (excludes most recent match)
+    pred = compute_match_prediction_offline(home, away, count=count, national=False, exclude_n_recent=1)
+    
+    # Print results
+    print(f"\n=== Backtest Prediction: {home} vs {away} ===")
+    print(f"Using {count} matches (excluding most recent)")
+    print(f"\nPredicted Scores:")
+    print(f"  {pred['home']}: {pred['score_home']}")
+    print(f"  {pred['away']}: {pred['score_away']}")
+    print(f"  Predicted Outcome: {pred['outcome']}")
+    if pred.get('h2h_impact'):
+        print(f"  H2H Impact: {pred['h2h_impact']:.2f}")
+    
+    if actual_result:
+        print(f"\nActual Result:")
+        print(f"  {actual_result['home']}: {actual_result['home_score']}")
+        print(f"  {actual_result['away']}: {actual_result['away_score']}")
+        print(f"  Actual Outcome: {actual_result['outcome']}")
+        print(f"\nVerification:")
+        if pred['outcome'] == actual_result['outcome']:
+            print(f"  ✅ Correct! Predicted {pred['outcome']} matches actual {actual_result['outcome']}")
+        else:
+            print(f"  ❌ Incorrect. Predicted {pred['outcome']} but actual was {actual_result['outcome']}")
+    else:
+        print(f"\n⚠️  Could not find actual result for most recent match in cache")
+        print(f"   (Make sure both teams have cached matches)")
+    quit()
+
+choose = input(f"1. National Team \n2. League team \n3. Cache utilities\n4. Exit\n:")
+check_data_entered_is_good(choose,4)
 
 if int(choose) == 1:
     print("national gang")
@@ -1229,8 +1470,8 @@ if int(choose) == 1:
     
 elif int(choose) == 2:
     league_team_list = print_file_info("allteam.txt").lower().split("\n")
-    chooose = input(f"1. Team VS Team \n2. Random Team VS Random Team \n3. Stat of a team\n4. Stat of a random team\n5. Exit\n:")
-    check_data_entered_is_good(chooose,5)
+    chooose = input(f"1. Team VS Team \n2. Random Team VS Random Team \n3. Stat of a team\n4. Stat of a random team\n5. Backtest prediction\n6. Exit\n:")
+    check_data_entered_is_good(chooose,6)
     x1 , x2 = randint(0,len(league_team_list)) , randint(0,len(league_team_list))
     if x1 == x2 and x1 != 0:
         x2-=1
@@ -1263,10 +1504,86 @@ elif int(choose) == 2:
         #nbOfGameToAnalyze = 20
         print(f"{team1} vs {team2}")
         team_vs_team(team1,team2,nbOfGameToAnalyze)
+    
+    elif int(chooose) == 5:
+        from compute.engine import compute_match_prediction_offline
+        from cache_utils import load_last_matches
+        team1 = choose_a_team(1).replace(" ","-")
+        team2 = choose_a_team(2).replace(" ","-")
+        count = input("How many matches to use for backtest? (default 19): ").strip()
+        if not count:
+            count = 19
+        else:
+            count = int(count)
+        
+        home_l = team1.lower()
+        away_l = team2.lower()
+        
+        # Get actual result from most recent match (check both teams' caches)
+        actual_result = None
+        for team, team_l in [(home_l, home_l), (away_l, away_l)]:
+            payload = load_last_matches(team, national=False)
+            if payload:
+                matches = payload.get("matches", [])
+                if matches:
+                    most_recent = matches[0]
+                    most_recent_home = most_recent.get("home", "").lower().replace(" ", "-")
+                    most_recent_away = most_recent.get("away", "").lower().replace(" ", "-")
+                    if (most_recent_home == home_l and most_recent_away == away_l) or \
+                       (most_recent_home == away_l and most_recent_away == home_l):
+                        score = most_recent.get("score", {})
+                        actual_result = {
+                            "home": most_recent.get("home", ""),
+                            "away": most_recent.get("away", ""),
+                            "home_score": score.get("home", 0),
+                            "away_score": score.get("away", 0),
+                        }
+                        if most_recent_home == home_l:
+                            if score.get("home", 0) > score.get("away", 0):
+                                actual_result["outcome"] = "H"
+                            elif score.get("home", 0) < score.get("away", 0):
+                                actual_result["outcome"] = "A"
+                            else:
+                                actual_result["outcome"] = "D"
+                        else:
+                            if score.get("away", 0) > score.get("home", 0):
+                                actual_result["outcome"] = "H"
+                            elif score.get("away", 0) < score.get("home", 0):
+                                actual_result["outcome"] = "A"
+                            else:
+                                actual_result["outcome"] = "D"
+                        break
+        
+        pred = compute_match_prediction_offline(team1, team2, count=count, national=False, exclude_n_recent=1)
+        
+        print(f"\n=== Backtest Prediction: {team1} vs {team2} ===")
+        print(f"Using {count} matches (excluding most recent)")
+        print(f"\nPredicted Scores:")
+        print(f"  {pred['home']}: {pred['score_home']}")
+        print(f"  {pred['away']}: {pred['score_away']}")
+        print(f"  Predicted Outcome: {pred['outcome']}")
+        if pred.get('h2h_impact'):
+            print(f"  H2H Impact: {pred['h2h_impact']:.2f}")
+        
+        if actual_result:
+            print(f"\nActual Result:")
+            print(f"  {actual_result['home']}: {actual_result['home_score']}")
+            print(f"  {actual_result['away']}: {actual_result['away_score']}")
+            print(f"  Actual Outcome: {actual_result['outcome']}")
+            print(f"\nVerification:")
+            if pred['outcome'] == actual_result['outcome']:
+                print(f"  ✅ Correct! Predicted {pred['outcome']} matches actual {actual_result['outcome']}")
+            else:
+                print(f"  ❌ Incorrect. Predicted {pred['outcome']} but actual was {actual_result['outcome']}")
+        else:
+            print(f"\n⚠️  Could not find actual result for most recent match in cache")
+            print(f"   (Make sure both teams have cached matches)")
         
     else:
         print("Good Bye")
         quit()
+elif int(choose) == 3:
+    cache_utilities_menu()
 else:
     print("Good bye")
     quit()

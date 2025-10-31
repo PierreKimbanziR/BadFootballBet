@@ -1,0 +1,208 @@
+{
+  "team": "bayern-munich",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/bayern-munich/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:49:57.845418",
+  "matches": [
+    {
+      "period": "juin 2025",
+      "home": "cologne",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "cologne 1 bayern-munich 4"
+    },
+    {
+      "period": "juin 2025",
+      "home": "m'gladbach",
+      "away": "bayern munich",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "m'gladbach 0 bayern-munich 3"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "club bruges",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "bayern-munich 4 club-bruges 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "dortmund",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "bayern-munich 2 dortmund 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "francfort",
+      "away": "bayern munich",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "francfort 0 bayern-munich 3"
+    },
+    {
+      "period": "juin 2025",
+      "home": "pafos",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "raw": "pafos 1 bayern-munich 5"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "brême",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "bayern-munich 4 brême 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "hoffenheim",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "hoffenheim 1 bayern-munich 4"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "chelsea",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "bayern-munich 3 chelsea 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "hambourg",
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "raw": "bayern-munich 5 hambourg 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "augsbourg",
+      "away": "bayern munich",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "augsbourg 2 bayern-munich 3"
+    },
+    {
+      "period": "juin 2025",
+      "home": "wiesbaden",
+      "away": "bayern munich",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "wiesbaden 2 bayern-munich 3"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "leipzig",
+      "score": {
+        "home": 6,
+        "away": 0
+      },
+      "raw": "bayern-munich 6 leipzig 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "stuttgart",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "stuttgart 1 bayern-munich 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "gc zurich",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "gc-zurich 1 bayern-munich 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "tottenham",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "bayern-munich 4 tottenham 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "lyon",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "bayern-munich 2 lyon 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "psg",
+      "away": "bayern munich",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "psg 2 bayern-munich 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "flamengo",
+      "away": "bayern munich",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "flamengo 2 bayern-munich 4"
+    },
+    {
+      "period": "juin 2025",
+      "home": "benfica",
+      "away": "bayern munich",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "benfica 1 bayern-munich 0"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "team": "west-ham",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/west-ham-united/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:21.020530",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "leeds",
+      "away": "west ham",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "leeds 2 west-ham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "west ham",
+      "away": "brentford",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "west-ham 0 brentford 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "arsenal",
+      "away": "west ham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "arsenal 2 west-ham 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "west ham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "everton 1 west-ham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "west ham",
+      "away": "crystal palace",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "west-ham 1 crystal-palace 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "west ham",
+      "away": "tottenham",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "west-ham 0 tottenham 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "nottingham",
+      "away": "west ham",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "nottingham 0 west-ham 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "west ham",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "wolverhampton 3 west-ham 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "west ham",
+      "away": "chelsea",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "raw": "west-ham 1 chelsea 5"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "west ham",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "sunderland 3 west-ham 0"
+    }
+  ]
+}

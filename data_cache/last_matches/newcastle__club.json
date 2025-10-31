@@ -1,0 +1,108 @@
+{
+  "team": "newcastle",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/newcastle/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:00.624779",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "tottenham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "newcastle 2 tottenham 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "fulham",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "newcastle 2 fulham 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "benfica",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "newcastle 3 benfica 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "brighton",
+      "away": "newcastle",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "brighton 2 newcastle 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "nottingham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "newcastle 2 nottingham 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "r. union sg",
+      "away": "newcastle",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "r.-union-sg 0 newcastle 4"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "arsenal",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "newcastle 1 arsenal 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "bradford",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "newcastle 4 bradford 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "bournemouth",
+      "away": "newcastle",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "bournemouth 0 newcastle 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "barcelone",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "newcastle 1 barcelone 2"
+    }
+  ]
+}

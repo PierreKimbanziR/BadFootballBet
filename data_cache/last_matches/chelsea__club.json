@@ -1,0 +1,108 @@
+{
+  "team": "chelsea",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/chelsea/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:14:51.923955",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "wolverhampton",
+      "away": "chelsea",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "wolverhampton 3 chelsea 4"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "sunderland",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "chelsea 1 sunderland 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "ajax",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "chelsea 5 ajax 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "nottingham",
+      "away": "chelsea",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "nottingham 0 chelsea 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "liverpool",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "chelsea 2 liverpool 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "benfica",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "chelsea 1 benfica 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "chelsea",
+      "away": "brighton",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "chelsea 1 brighton 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "lincoln",
+      "away": "chelsea",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "lincoln 1 chelsea 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "man united",
+      "away": "chelsea",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "man-united 2 chelsea 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "bayern munich",
+      "away": "chelsea",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "bayern-munich 3 chelsea 1"
+    }
+  ]
+}

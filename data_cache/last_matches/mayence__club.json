@@ -1,0 +1,188 @@
+{
+  "team": "mayence",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/1-fsv-mainz-05/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:16.694892",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "stuttgart",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "mayence 0 stuttgart 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "stuttgart",
+      "away": "mayence",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "stuttgart 2 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "zrinjski",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "mayence 1 zrinjski 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "leverkusen",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "mayence 3 leverkusen 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hambourg",
+      "away": "mayence",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "hambourg 4 mayence 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "omónia nicosie",
+      "away": "mayence",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "omónia-nicosie 0 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "dortmund",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "mayence 0 dortmund 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "mayence",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "augsbourg 1 mayence 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "mayence 0 leipzig 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "mayence",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "wolfsbourg 1 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "rosenborg",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "mayence 4 rosenborg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "cologne",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "mayence 0 cologne 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "rosenborg",
+      "away": "mayence",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "rosenborg 2 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "dresde",
+      "away": "mayence",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "dresde 0 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "strasbourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "mayence 0 strasbourg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "mayence",
+      "away": "seekirchen",
+      "score": {
+        "home": 5,
+        "away": 0
+      },
+      "raw": "mayence 5 seekirchen 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "sarrebruck",
+      "away": "mayence",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "sarrebruck 1 mayence 4"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "bayern alzenau",
+      "away": "mayence",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "bayern-alzenau 0 mayence 4"
+    }
+  ]
+}

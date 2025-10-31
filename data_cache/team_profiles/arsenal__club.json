@@ -1,0 +1,42 @@
+{
+  "team": "arsenal",
+  "national": false,
+  "scraped_at": "2025-10-30T21:53:29.997722",
+  "stats": {
+    "goals_for": 4,
+    "goals_against": 20,
+    "target_shots": 9,
+    "dribbles": 4,
+    "possession": 3,
+    "passing_accuracy": 3,
+    "center_accuracy": 8,
+    "tackles": 14,
+    "duels_won": 15
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 1
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

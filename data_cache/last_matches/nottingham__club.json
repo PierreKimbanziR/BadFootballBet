@@ -1,0 +1,108 @@
+{
+  "team": "nottingham",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/nottingham-forest-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:18.137784",
+  "matches": [
+    {
+      "period": "septembre 2025",
+      "home": "bournemouth",
+      "away": "nottingham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "bournemouth 2 nottingham 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "nottingham",
+      "away": "porto",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "nottingham 2 porto 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "nottingham",
+      "away": "chelsea",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "nottingham 0 chelsea 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "newcastle",
+      "away": "nottingham",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "newcastle 2 nottingham 0"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "nottingham",
+      "away": "midtjylland",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "nottingham 2 midtjylland 3"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "nottingham",
+      "away": "sunderland",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "nottingham 0 sunderland 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "betis",
+      "away": "nottingham",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "betis 2 nottingham 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "burnley",
+      "away": "nottingham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "burnley 1 nottingham 1"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "swansea",
+      "away": "nottingham",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "swansea 3 nottingham 2"
+    },
+    {
+      "period": "septembre 2025",
+      "home": "arsenal",
+      "away": "nottingham",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "arsenal 3 nottingham 0"
+    }
+  ]
+}

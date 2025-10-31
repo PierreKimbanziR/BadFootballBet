@@ -1,0 +1,168 @@
+{
+  "team": "leipzig",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/rb-leipzig/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:49:59.142113",
+  "matches": [
+    {
+      "period": "mai 2025",
+      "home": "cottbus",
+      "away": "leipzig",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "cottbus 1 leipzig 4"
+    },
+    {
+      "period": "mai 2025",
+      "home": "augsbourg",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "raw": "augsbourg 0 leipzig 6"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "hambourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "leipzig 2 hambourg 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "dukla",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "leipzig 2 dukla 2"
+    },
+    {
+      "period": "mai 2025",
+      "home": "dortmund",
+      "away": "leipzig",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "dortmund 1 leipzig 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "wolfsbourg",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "wolfsbourg 0 leipzig 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "cologne",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "leipzig 3 cologne 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "mayence",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "mayence 0 leipzig 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "heidenheim",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leipzig 2 heidenheim 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "bayern munich",
+      "away": "leipzig",
+      "score": {
+        "home": 6,
+        "away": 0
+      },
+      "raw": "bayern-munich 6 leipzig 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "sandhausen",
+      "away": "leipzig",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "sandhausen 2 leipzig 4"
+    },
+    {
+      "period": "mai 2025",
+      "home": "lens",
+      "away": "leipzig",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "lens 2 leipzig 1"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "atalanta",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "leipzig 1 atalanta 2"
+    },
+    {
+      "period": "mai 2025",
+      "home": "leipzig",
+      "away": "toulouse",
+      "score": {
+        "home": 7,
+        "away": 0
+      },
+      "raw": "leipzig 7 toulouse 0"
+    },
+    {
+      "period": "mai 2025",
+      "home": "zfc meuselwitz",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "zfc-meuselwitz 0 leipzig 3"
+    },
+    {
+      "period": "mai 2025",
+      "home": "santos",
+      "away": "leipzig",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "santos 1 leipzig 3"
+    }
+  ]
+}

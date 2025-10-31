@@ -1,0 +1,198 @@
+{
+  "team": "leverkusen",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/bayer-04-leverkusen/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:02.642349",
+  "matches": [
+    {
+      "period": "janvier 2025",
+      "home": "paderborn",
+      "away": "leverkusen",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "paderborn 2 leverkusen 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "fribourg",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leverkusen 2 fribourg 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "psg",
+      "score": {
+        "home": 2,
+        "away": 7
+      },
+      "raw": "leverkusen 2 psg 7"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "mayence",
+      "away": "leverkusen",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "mayence 3 leverkusen 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "union berlin",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leverkusen 2 union-berlin 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "psv",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "leverkusen 1 psv 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "leverkusen",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "sankt-pauli 1 leverkusen 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "m'gladbach",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "leverkusen 1 m'gladbach 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "copenhague",
+      "away": "leverkusen",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "copenhague 2 leverkusen 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "francfort",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "leverkusen 3 francfort 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "viktoria col",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "leverkusen 2 viktoria-col 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "brême",
+      "away": "leverkusen",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "brême 3 leverkusen 3"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "hoffenheim",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "leverkusen 1 hoffenheim 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "großaspach",
+      "away": "leverkusen",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "großaspach 0 leverkusen 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "chelsea",
+      "away": "leverkusen",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "chelsea 2 leverkusen 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "pise",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "leverkusen 3 pise 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "fortuna",
+      "away": "leverkusen",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "fortuna 1 leverkusen 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "bochum",
+      "away": "leverkusen",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "bochum 0 leverkusen 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "leverkusen",
+      "away": "rw oberhausen",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "leverkusen 2 rw-oberhausen 0"
+    }
+  ]
+}

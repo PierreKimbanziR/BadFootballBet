@@ -1,0 +1,108 @@
+{
+  "team": "burnley",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/burnley-fc/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:12.276818",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "burnley",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "wolverhampton 2 burnley 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "leeds",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "burnley 2 leeds 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "aston villa",
+      "away": "burnley",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "aston-villa 2 burnley 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "man city",
+      "away": "burnley",
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "raw": "man-city 5 burnley 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "cardiff",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "burnley 1 cardiff 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "nottingham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "burnley 1 nottingham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "liverpool",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "burnley 0 liverpool 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "man united",
+      "away": "burnley",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "man-united 3 burnley 2"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "derby",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "burnley 2 derby 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "burnley",
+      "away": "sunderland",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "burnley 2 sunderland 0"
+    }
+  ]
+}

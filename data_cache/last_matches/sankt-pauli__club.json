@@ -1,0 +1,188 @@
+{
+  "team": "sankt-pauli",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/fc-st-pauli/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:14.271852",
+  "matches": [
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "hoffenheim",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "sankt-pauli 2 hoffenheim 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "francfort",
+      "away": "sankt pauli",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "francfort 2 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "hoffenheim",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "sankt-pauli 0 hoffenheim 3"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "brême",
+      "away": "sankt pauli",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "brême 1 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "leverkusen",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "sankt-pauli 1 leverkusen 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "stuttgart",
+      "away": "sankt pauli",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "stuttgart 2 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "augsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "sankt-pauli 2 augsbourg 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hambourg",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "hambourg 0 sankt-pauli 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "dortmund",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "sankt-pauli 3 dortmund 3"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "norderstedt",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "norderstedt 0 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hellas",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "hellas 0 sankt-pauli 1"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "coventry",
+      "away": "sankt pauli",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "coventry 2 sankt-pauli 2"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "sankt pauli",
+      "away": "nice",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "sankt-pauli 2 nice 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "silkeborg",
+      "away": "sankt pauli",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "raw": "silkeborg 1 sankt-pauli 4"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "drochtersen",
+      "away": "sankt pauli",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "drochtersen 1 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "firrel",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 10
+      },
+      "raw": "firrel 0 sankt-pauli 10"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "hertha",
+      "away": "sankt pauli",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "hertha 0 sankt-pauli 0"
+    },
+    {
+      "period": "janvier 2025",
+      "home": "brunswick",
+      "away": "sankt pauli",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "brunswick 1 sankt-pauli 1"
+    }
+  ]
+}

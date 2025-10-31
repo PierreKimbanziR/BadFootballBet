@@ -1,0 +1,208 @@
+{
+  "team": "dortmund",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/borussia-dortmund/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:01.435330",
+  "matches": [
+    {
+      "period": "juin 2025",
+      "home": "francfort",
+      "away": "dortmund",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "francfort 1 dortmund 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "cologne",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "dortmund 1 cologne 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "copenhague",
+      "away": "dortmund",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "copenhague 2 dortmund 4"
+    },
+    {
+      "period": "juin 2025",
+      "home": "bayern munich",
+      "away": "dortmund",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "bayern-munich 2 dortmund 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "leipzig",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "dortmund 1 leipzig 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "bilbao",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "raw": "dortmund 4 bilbao 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "mayence",
+      "away": "dortmund",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "mayence 0 dortmund 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "dortmund 1 wolfsbourg 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "juventus",
+      "away": "dortmund",
+      "score": {
+        "home": 4,
+        "away": 4
+      },
+      "raw": "juventus 4 dortmund 4"
+    },
+    {
+      "period": "juin 2025",
+      "home": "heidenheim",
+      "away": "dortmund",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "heidenheim 0 dortmund 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "union berlin",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "raw": "dortmund 3 union-berlin 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "sankt pauli",
+      "away": "dortmund",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "sankt-pauli 3 dortmund 3"
+    },
+    {
+      "period": "juin 2025",
+      "home": "rw essen",
+      "away": "dortmund",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "rw-essen 0 dortmund 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "juventus",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "dortmund 1 juventus 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "lille",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "dortmund 3 lille 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "sf siegen",
+      "away": "dortmund",
+      "score": {
+        "home": 1,
+        "away": 8
+      },
+      "raw": "sf-siegen 1 dortmund 8"
+    },
+    {
+      "period": "juin 2025",
+      "home": "real madrid",
+      "away": "dortmund",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "real-madrid 3 dortmund 2"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "monterrey",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "dortmund 2 monterrey 1"
+    },
+    {
+      "period": "juin 2025",
+      "home": "dortmund",
+      "away": "ulsan",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "dortmund 1 ulsan 0"
+    },
+    {
+      "period": "juin 2025",
+      "home": "mamelodi",
+      "away": "dortmund",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "mamelodi 3 dortmund 4"
+    }
+  ]
+}

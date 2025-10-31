@@ -1,0 +1,42 @@
+{
+  "team": "bournemouth",
+  "national": false,
+  "scraped_at": "2025-10-30T22:32:02.395315",
+  "stats": {
+    "goals_for": 4,
+    "goals_against": 12,
+    "target_shots": 5,
+    "dribbles": 4,
+    "possession": 8,
+    "passing_accuracy": 12,
+    "center_accuracy": 20,
+    "tackles": 10,
+    "duels_won": 8
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 2
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

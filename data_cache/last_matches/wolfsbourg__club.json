@@ -1,0 +1,178 @@
+{
+  "team": "wolfsbourg",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/vfl-wolfsbourg/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:11.664150",
+  "matches": [
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "kiel",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "wolfsbourg 0 kiel 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hambourg",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "hambourg 0 wolfsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "stuttgart",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "wolfsbourg 0 stuttgart 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "hertha",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "wolfsbourg 0 hertha 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "augsbourg",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "augsbourg 3 wolfsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "leipzig",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "wolfsbourg 0 leipzig 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "dortmund",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "dortmund 1 wolfsbourg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "cologne",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "raw": "wolfsbourg 3 cologne 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "paderborn",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "raw": "wolfsbourg 1 paderborn 2"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "mayence",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "wolfsbourg 1 mayence 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "heidenheim",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "heidenheim 1 wolfsbourg 3"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "hemelingen",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 0,
+        "away": 9
+      },
+      "raw": "hemelingen 0 wolfsbourg 9"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "brighton",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "brighton 2 wolfsbourg 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "brighton",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "brighton 2 wolfsbourg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "feyenoord",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "raw": "feyenoord 4 wolfsbourg 0"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "wolfsbourg",
+      "away": "espanyol",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "raw": "wolfsbourg 0 espanyol 1"
+    },
+    {
+      "period": "juillet 2025",
+      "home": "magdebourg",
+      "away": "wolfsbourg",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "magdebourg 3 wolfsbourg 4"
+    }
+  ]
+}

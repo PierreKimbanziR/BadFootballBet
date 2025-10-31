@@ -1,0 +1,42 @@
+{
+  "team": "brighton",
+  "national": false,
+  "scraped_at": "2025-10-30T21:53:34.240723",
+  "stats": {
+    "goals_for": 8,
+    "goals_against": 5,
+    "target_shots": 7,
+    "dribbles": 3,
+    "possession": 12,
+    "passing_accuracy": 8,
+    "center_accuracy": 4,
+    "tackles": 3,
+    "duels_won": 5
+  },
+  "league": {
+    "teams_count": 20,
+    "position": 13
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

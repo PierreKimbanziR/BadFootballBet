@@ -1,0 +1,208 @@
+{
+  "team": "m'gladbach",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/borussia-vfl-monchengladbach/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T20:50:19.168140",
+  "matches": [
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "karlsruhe",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "m'gladbach 3 karlsruhe 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "bayern munich",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "m'gladbach 0 bayern-munich 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "union berlin",
+      "away": "m'gladbach",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "raw": "union-berlin 3 m'gladbach 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "münster",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "m'gladbach 3 münster 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "fribourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "m'gladbach 0 fribourg 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "francfort",
+      "score": {
+        "home": 4,
+        "away": 6
+      },
+      "raw": "m'gladbach 4 francfort 6"
+    },
+    {
+      "period": "mars 2025",
+      "home": "leverkusen",
+      "away": "m'gladbach",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "leverkusen 1 m'gladbach 1"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "brême",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "raw": "m'gladbach 0 brême 4"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "schalke 04",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "m'gladbach 2 schalke-04 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "stuttgart",
+      "away": "m'gladbach",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "stuttgart 1 m'gladbach 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "hambourg",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "m'gladbach 0 hambourg 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "atlas",
+      "away": "m'gladbach",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "atlas 2 m'gladbach 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "brentford",
+      "away": "m'gladbach",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "raw": "brentford 2 m'gladbach 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "valence",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "m'gladbach 2 valence 0"
+    },
+    {
+      "period": "mars 2025",
+      "home": "nuremberg",
+      "away": "m'gladbach",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "raw": "nuremberg 0 m'gladbach 2"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "metalist 1925",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "m'gladbach 1 metalist-1925 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "aue",
+      "away": "m'gladbach",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "aue 0 m'gladbach 3"
+    },
+    {
+      "period": "mars 2025",
+      "home": "neunkirchen",
+      "away": "m'gladbach",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "raw": "neunkirchen 0 m'gladbach 5"
+    },
+    {
+      "period": "mars 2025",
+      "home": "rheine",
+      "away": "m'gladbach",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "raw": "rheine 2 m'gladbach 4"
+    },
+    {
+      "period": "mars 2025",
+      "home": "m'gladbach",
+      "away": "viktoria col",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "m'gladbach 2 viktoria-col 0"
+    }
+  ]
+}

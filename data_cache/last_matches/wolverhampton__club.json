@@ -1,0 +1,108 @@
+{
+  "team": "wolverhampton",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/wolverhampton-wanderers/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:23.943327",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "chelsea",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "raw": "wolverhampton 3 chelsea 4"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "burnley",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "wolverhampton 2 burnley 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "sunderland",
+      "away": "wolverhampton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "sunderland 2 wolverhampton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "brighton",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "wolverhampton 1 brighton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "tottenham",
+      "away": "wolverhampton",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "tottenham 1 wolverhampton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "wolverhampton 2 everton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "leeds",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "raw": "wolverhampton 1 leeds 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "newcastle",
+      "away": "wolverhampton",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "raw": "newcastle 1 wolverhampton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "wolverhampton 2 everton 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "west ham",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "raw": "wolverhampton 3 west-ham 2"
+    }
+  ]
+}

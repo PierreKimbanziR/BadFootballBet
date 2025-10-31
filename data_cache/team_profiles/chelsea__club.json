@@ -1,0 +1,41 @@
+{
+  "team": "chelsea",
+  "national": false,
+  "scraped_at": "2025-10-30T21:42:22.100387",
+  "stats": {
+    "goals_for": 1,
+    "goals_against": 12,
+    "target_shots": 2,
+    "dribbles": 4,
+    "possession": 2,
+    "passing_accuracy": 2,
+    "center_accuracy": 18,
+    "tackles": 9,
+    "duels_won": 12
+  },
+  "league": {
+    "teams_count": 20
+  },
+  "squad": {
+    "starting_xi": [
+      "david raya",
+      "r. calafiori",
+      "gabriel magalhães",
+      "w. saliba",
+      "j. timber",
+      "d. rice",
+      "martín zubimendi",
+      "m. ødegaard",
+      "l. trossard",
+      "v. gyökeres",
+      "b. saka"
+    ],
+    "unavailable": [
+      "gabriel jesus",
+      "m. ødegaard",
+      "w. saliba",
+      "k. havertz",
+      "n. madueke"
+    ]
+  }
+}

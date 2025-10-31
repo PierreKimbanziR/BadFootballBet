@@ -1,0 +1,108 @@
+{
+  "team": "everton",
+  "national": false,
+  "source_url": "https://www.footmercato.net/club/everton/calendrier/#tabPlayed",
+  "scraped_at": "2025-10-30T22:15:06.456604",
+  "matches": [
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "tottenham",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "raw": "everton 0 tottenham 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "man city",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "man-city 2 everton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "crystal palace",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "everton 2 crystal-palace 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "west ham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "raw": "everton 1 west-ham 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "wolverhampton 2 everton 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "liverpool",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "raw": "liverpool 2 everton 1"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "aston villa",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "raw": "everton 0 aston-villa 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "wolverhampton",
+      "away": "everton",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "raw": "wolverhampton 2 everton 3"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "mansfield town",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "everton 2 mansfield-town 0"
+    },
+    {
+      "period": "août 2025",
+      "home": "everton",
+      "away": "brighton",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "raw": "everton 2 brighton 0"
+    }
+  ]
+}
